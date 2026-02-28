@@ -40,7 +40,7 @@ A ComfyUI custom node that resizes images and masks together and returns the out
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/YOUR_USERNAME/comfyui-ihor-resize.git
+git clone https://github.com/ihorpankin/comfyui-ihor-resize.git
 ```
 
 Then restart ComfyUI. The node appears under **image/transform** as **Ihor Resize**.
